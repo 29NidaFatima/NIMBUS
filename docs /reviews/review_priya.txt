@@ -1,0 +1,20 @@
+FICTIONAL DEMO DATA
+
+PERFORMANCE REVIEW 2026 - Priya Sharma
+Document type: Annual performance review
+Access: Confidential. The employee, their manager and HR only.
+
+Employee:    Priya Sharma
+Team:        Platform, Nimbus Technologies
+Review year: 2026
+Reviewer:    Rahul Menon
+Rating:      Exceeds Expectations
+
+Key strength
+Led the move of the billing service to Kubernetes, cutting deployment time from 40 minutes to 12 minutes.
+
+Area to improve
+Delegate more and document design decisions earlier.
+
+Summary
+Priya Sharma received a rating of Exceeds Expectations for 2026.

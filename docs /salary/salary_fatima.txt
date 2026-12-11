@@ -1,0 +1,15 @@
+FICTIONAL DEMO DATA
+
+SALARY RECORD - Fatima Sheikh
+Document type: Compensation record
+Access: Strictly confidential. HR only.
+
+Employee:                Fatima Sheikh
+Company:                 Nimbus Technologies
+Current annual salary:   INR 11 lakh
+Proposed hike:           10 percent
+Hike effective from:     April 2027
+Salary after hike:       INR 12.1 lakh per year (if the proposed hike is approved)
+
+Summary
+Fatima Sheikh currently earns INR 11 lakh a year. A hike of 10 percent is proposed for April 2027, which would take the annual salary to INR 12.1 lakh.

@@ -1,0 +1,15 @@
+FICTIONAL DEMO DATA
+
+SALARY RECORD - Arjun Nair
+Document type: Compensation record
+Access: Strictly confidential. HR only.
+
+Employee:                Arjun Nair
+Company:                 Nimbus Technologies
+Current annual salary:   INR 18 lakh
+Proposed hike:           8 percent
+Hike effective from:     April 2027
+Salary after hike:       INR 19.44 lakh per year (if the proposed hike is approved)
+
+Summary
+Arjun Nair currently earns INR 18 lakh a year. A hike of 8 percent is proposed for April 2027, which would take the annual salary to INR 19.44 lakh.

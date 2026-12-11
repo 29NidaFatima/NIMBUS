@@ -1,0 +1,15 @@
+FICTIONAL DEMO DATA
+
+SALARY RECORD - Sneha Iyer
+Document type: Compensation record
+Access: Strictly confidential. HR only.
+
+Employee:                Sneha Iyer
+Company:                 Nimbus Technologies
+Current annual salary:   INR 22 lakh
+Proposed hike:           12 percent
+Hike effective from:     April 2027
+Salary after hike:       INR 24.64 lakh per year (if the proposed hike is approved)
+
+Summary
+Sneha Iyer currently earns INR 22 lakh a year. A hike of 12 percent is proposed for April 2027, which would take the annual salary to INR 24.64 lakh.

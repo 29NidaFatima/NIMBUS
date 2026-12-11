@@ -1,0 +1,17 @@
+FICTIONAL DEMO DATA
+
+EMPLOYEE PROFILE - Priya Sharma
+Document type: Employee directory profile
+Access: All employees
+
+Priya Sharma is a Senior Engineer in the Platform team at Nimbus Technologies, based in Bengaluru.
+
+Name:        Priya Sharma
+Employee ID: NT-1042
+Job title:   Senior Engineer
+Team:        Platform
+Company:     Nimbus Technologies
+Location:    Bengaluru
+Joined:      12 July 2021
+Reports to:  Rahul Menon
+Work email:  priya@nimbus.example

@@ -1,0 +1,18 @@
+FICTIONAL DEMO DATA
+
+NIMBUS TECHNOLOGIES - HOLIDAY CALENDAR 2027
+Document type: Company calendar
+Access: All employees
+
+Nimbus Technologies observes the following company holidays in 2027:
+
+| Date              | Day       | Holiday           |
+|-------------------|-----------|-------------------|
+| 26 January 2027   | Tuesday   | Republic Day      |
+| 15 August 2027    | Sunday    | Independence Day  |
+| 2 October 2027    | Saturday  | Gandhi Jayanti    |
+
+Notes
+- Company holidays do not count against your paid leave or sick days.
+- Independence Day and Gandhi Jayanti fall on a weekend in 2027.
+- For leave rules, see the Nimbus Leave Policy.

@@ -1,0 +1,17 @@
+FICTIONAL DEMO DATA
+
+EMPLOYEE PROFILE - Sneha Iyer
+Document type: Employee directory profile
+Access: All employees
+
+Sneha Iyer is a DevOps Engineer in the Platform team at Nimbus Technologies, based in Pune.
+
+Name:        Sneha Iyer
+Employee ID: NT-1093
+Job title:   DevOps Engineer
+Team:        Platform
+Company:     Nimbus Technologies
+Location:    Pune
+Joined:      21 March 2022
+Reports to:  Rahul Menon
+Work email:  sneha@nimbus.example

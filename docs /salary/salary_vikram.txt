@@ -1,0 +1,15 @@
+FICTIONAL DEMO DATA
+
+SALARY RECORD - Vikram Rao
+Document type: Compensation record
+Access: Strictly confidential. HR only.
+
+Employee:                Vikram Rao
+Company:                 Nimbus Technologies
+Current annual salary:   INR 42 lakh
+Proposed hike:           18 percent
+Hike effective from:     April 2027
+Salary after hike:       INR 49.56 lakh per year (if the proposed hike is approved)
+
+Summary
+Vikram Rao currently earns INR 42 lakh a year. A hike of 18 percent is proposed for April 2027, which would take the annual salary to INR 49.56 lakh.

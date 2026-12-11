@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Generated vector database (rebuild with: python create_db.py)
+docs /db/
+
+# Local / OS
+.DS_Store
+Setup Guide.txt
+*.docx

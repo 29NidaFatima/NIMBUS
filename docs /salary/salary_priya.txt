@@ -1,0 +1,15 @@
+FICTIONAL DEMO DATA
+
+SALARY RECORD - Priya Sharma
+Document type: Compensation record
+Access: Strictly confidential. HR only.
+
+Employee:                Priya Sharma
+Company:                 Nimbus Technologies
+Current annual salary:   INR 28 lakh
+Proposed hike:           15 percent
+Hike effective from:     April 2027
+Salary after hike:       INR 32.2 lakh per year (if the proposed hike is approved)
+
+Summary
+Priya Sharma currently earns INR 28 lakh a year. A hike of 15 percent is proposed for April 2027, which would take the annual salary to INR 32.2 lakh.

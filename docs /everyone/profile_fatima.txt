@@ -1,0 +1,17 @@
+FICTIONAL DEMO DATA
+
+EMPLOYEE PROFILE - Fatima Sheikh
+Document type: Employee directory profile
+Access: All employees
+
+Fatima Sheikh is an Associate Engineer in the Platform team at Nimbus Technologies, based in Pune.
+
+Name:        Fatima Sheikh
+Employee ID: NT-1250
+Job title:   Associate Engineer
+Team:        Platform
+Company:     Nimbus Technologies
+Location:    Pune
+Joined:      1 August 2024
+Reports to:  Rahul Menon
+Work email:  fatima@nimbus.example
