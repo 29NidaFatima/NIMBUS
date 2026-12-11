@@ -73,7 +73,6 @@ NIMBUS /
 ├── nimbus_server.py          # MCP server exposing the role-filtered search tool
 ├── requirements.txt
 ├── PROJECT_REPORT.md         # Detailed write-up: design, code walkthrough, limitations
-├── NIMBUS_Interview_QA.pdf   # 105 technical Q&A about the project
 ├── CLAUDE.md                 # Guidance for Claude Code
 └── docs /                    # Note: folder name has a trailing space
     ├── everyone/

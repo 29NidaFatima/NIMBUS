@@ -11,3 +11,6 @@ docs /db/
 .DS_Store
 Setup Guide.txt
 *.docx
+
+# Personal interview prep (kept local only)
+NIMBUS_Interview_QA.pdf

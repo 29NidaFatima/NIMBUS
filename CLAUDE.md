@@ -20,7 +20,6 @@ NIMBUS /                      <- project root (folder name ends with a space)
 ├── README.md                 # Project overview for GitHub
 ├── requirements.txt          # chromadb, mcp<2
 ├── PROJECT_REPORT.md         # Full project explanation (for interviews / onboarding)
-├── NIMBUS_Interview_QA.pdf   # Technical interview Q&A about this project
 └── docs /                    # NOTE: trailing space in folder name ("docs ")
     ├── everyone/   # profiles, leave/WFH policy, holiday calendar -> all roles
     ├── reviews/    # performance reviews                          -> hr, manager
